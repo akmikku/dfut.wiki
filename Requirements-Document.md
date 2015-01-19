@@ -11,3 +11,4 @@
 1. The system shall allow merging/joining of two or more datasets. The merge/join criteria shall be user defined. The system shall further provide the option to save the intermediate merged data file.
 1. The system shall also provide a utility tool to rename all files in a directory with a user defined pattern.
 1. The system shall also provide a utility tool to apply same (user defined simple operations like adding a new data column) to all files in a directory with a user defined pattern.
+1. The system shall allow removal of duplicates from selected column/s.
