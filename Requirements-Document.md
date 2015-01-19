@@ -3,7 +3,7 @@
 	1.1 UI is menu driven - open data file(s), close data file(s), manage data file(s), Save, Save As. Close will prompt the user for close with the options of saving, saving as, or without saving.  If the option is without saving then the system shall warn the user of losing unsaved work.
 	1.2 The system shall support change history (undo, redo) up to 25 most recent changes.
 	1.3 The system shall display each data file as a 2D data table in its own tab.
-The system shall visualize selected data columns from an open file as x-y plot (scatter plot, line plot); Pie Chart; Bar Chart; and Box Plot.
+1. The system shall visualize selected data columns from an open file as x-y plot (scatter plot, line plot); Pie Chart; Bar Chart; and Box Plot.
 1. The system shall support descriptive statistics operations on entire or selected sub-set of the data. The system shall also support basis mathematical operations on the selected data.
 1. The system shall allow sorting of any open dataset either by rows or columns.
 1. The system  shall allow searching within or across datasets. Search option must include partial word search, exact word search (case sensitive or case insensitive), wild-card/regular-expression search.
