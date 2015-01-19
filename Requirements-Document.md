@@ -1,4 +1,4 @@
-#### Design and develop a simple yet powerful tool text (ASCII) data processing and manipulation tool that meets following requirements:
+#### Design and develop a simple yet powerful text (ASCII) data processing and manipulation tool that meets following requirements:
 1. The system shall provide a graphical user interface (GUI) to open or more text data files. NOTE: The first version of the tool only handles ASCII text data files (no excel, or word or any other binary files need to be handled).
 	1.1 UI is menu driven - open data file(s), close data file(s), manage data file(s), Save, Save As. Close will prompt the user for close with the options of saving, saving as, or without saving.  If the option is without saving then the system shall warn the user of losing unsaved work.
 	1.2 The system shall support change history (undo, redo) up to 25 most recent changes.
