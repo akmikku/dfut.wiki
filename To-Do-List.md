@@ -6,6 +6,7 @@
 4. Start by creating the wrapper class to launch the application (DfutApp.java) that will only have the main method and call DfutWin from it.
 
     Read a quick java refresher on inheritance (and other closely related topics: encapsulation and Polymorphism).
+
     Try to figure out how to make the application to have platform specific look & feel e.g. Window GUI looks very different from Linux or Mac GUI. Hint: Find out how to install System lookAndFeel.
 
 5. Create DfutWin class that extends JFrame.
