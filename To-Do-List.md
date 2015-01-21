@@ -1,3 +1,6 @@
+### Resources:
+[Java Training - Part 1](http://www.oracle.com/technetwork/java/basicjava1-135508.html)
+[Java Training - Part 2](http://www.oracle.com/technetwork/java/basicjava2-138746.html)
 ### To-Do: 
 
 1. Create the application logo.
